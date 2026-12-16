@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy and Terms of Use for UNO Stack Flow (vn.daemonstack.unostackflow) by Daemon Stack.">
+  <meta name="theme-color" content="#F8F6F1">
+  <title>Privacy Policy &amp; Terms - UNO Stack Flow | Daemon Stack</title>
+  <style>
+    :root {
+      --bg-paper: #F8F6F1;
+      --bg-warm: #F1EDE4;
+      --card-bg: #FFFFFF;
+      --subcard-bg: #F8FAFC;
+      --card-border: #E2E8F0;
+      --card-border-strong: #CBD5E1;
+      --text-heading: #0F172A;
+      --text-main: #1E293B;
+      --text-muted: #475569;
+      --suit-coral: #FF6B8B;
+      --suit-coral-ink: #E11D48;
+      --suit-sky: #38BDF8;
+      --suit-sky-ink: #0284C7;
+      --suit-mint: #10B981;
+      --suit-mint-ink: #059669;
+      --suit-amber: #F59E0B;
+      --suit-amber-ink: #B45309;
+      --shadow: 0 16px 40px rgba(15, 23, 42, 0.07);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
+      color: var(--text-main);
+      background:
+        radial-gradient(circle at 10% 10%, rgba(255, 107, 139, 0.11), transparent 34%),
+        radial-gradient(circle at 90% 14%, rgba(56, 189, 248, 0.12), transparent 36%),
+        radial-gradient(circle at 82% 86%, rgba(16, 185, 129, 0.10), transparent 38%),
+        radial-gradient(circle at 16% 84%, rgba(245, 158, 11, 0.09), transparent 34%),
+        linear-gradient(165deg, var(--bg-paper) 0%, var(--bg-warm) 100%);
+      background-attachment: fixed;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding: 28px 16px 56px;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px 28px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 5px;
+      background: linear-gradient(
+        90deg,
+        var(--suit-coral) 0%,
+        var(--suit-coral) 25%,
+        var(--suit-sky) 25%,
+        var(--suit-sky) 50%,
+        var(--suit-mint) 50%,
+        var(--suit-mint) 75%,
+        var(--suit-amber) 75%,
+        var(--suit-amber) 100%
+      );
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .deck-emblem {
+      width: 60px;
+      height: 60px;
+      border-radius: 16px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(155deg, #FFFFFF 0%, #F5F1E8 100%);
+      border: 1.5px solid var(--card-border-strong);
+      box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+    }
+
+    .deck-emblem svg {
+      width: 48px;
+      height: 48px;
+      display: block;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--suit-coral-ink);
+      margin: 0 0 4px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 2.9vw, 2.0rem);
+      line-height: 1.22;
+      font-weight: 800;
+      color: var(--text-heading);
+      letter-spacing: -0.015em;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: #F1F5F9;
+      border: 1px solid var(--card-border-strong);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--text-muted);
+      font: inherit;
+      font-size: 0.88rem;
+      font-weight: 700;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.16s ease, color 0.16s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--text-heading);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--text-heading);
+      color: #FFFFFF;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .meta-pill {
+      background: var(--subcard-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 14px;
+      padding: 10px 14px;
+    }
+
+    .meta-label {
+      display: block;
+      font-size: 0.73rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 2px;
+    }
+
+    .meta-val {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-heading);
+      word-break: break-word;
+    }
+
+    .meta-val small {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .meta-val code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      color: var(--suit-sky-ink);
+      background: #E0F2FE;
+      padding: 1px 6px;
+      border-radius: 6px;
+    }
+
+    .policy-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    .lang-banner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 16px;
+      margin-bottom: 20px;
+      border-bottom: 1px solid var(--card-border);
+    }
+
+    .lang-tag {
+      display: inline-block;
+      background: #ECFDF5;
+      color: var(--suit-mint-ink);
+      border: 1px solid #A7F3D0;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 4px 12px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .summary-callout {
+      background: linear-gradient(135deg, #FFFBF2 0%, #F0F9FF 100%);
+      border: 1px solid #BAE6FD;
+      border-left: 4px solid var(--suit-sky-ink);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin-bottom: 24px;
+      font-size: 0.96rem;
+      color: var(--text-main);
+    }
+
+    .summary-callout strong {
+      color: var(--text-heading);
+    }
+
+    section.policy-section h2 {
+      font-size: 1.14rem;
+      font-weight: 800;
+      color: var(--text-heading);
+      margin: 26px 0 8px;
+      padding: 2px 0 2px 12px;
+      border-left: 4px solid var(--suit-mint);
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    section.policy-section h2:first-of-type {
+      margin-top: 8px;
+    }
+
+    section.policy-section h2:nth-of-type(4n+1) {
+      border-left-color: var(--suit-coral);
+    }
+
+    section.policy-section h2:nth-of-type(4n+2) {
+      border-left-color: var(--suit-sky);
+    }
+
+    section.policy-section h2:nth-of-type(4n+3) {
+      border-left-color: var(--suit-mint);
+    }
+
+    section.policy-section h2:nth-of-type(4n) {
+      border-left-color: var(--suit-amber);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--text-main);
+    }
+
+    ul {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--text-main);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--text-heading);
+    }
+
+    code.inline {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.87em;
+      background: #F1F5F9;
+      border: 1px solid var(--card-border-strong);
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: var(--suit-coral-ink);
+    }
+
+    a {
+      color: var(--suit-sky-ink);
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(2, 132, 199, 0.35);
+    }
+
+    a:hover {
+      color: var(--text-heading);
+      border-bottom-color: var(--text-heading);
+    }
+
+    .contact-box {
+      background: var(--subcard-bg);
+      border: 1px solid var(--card-border-strong);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: 10px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-top: 12px;
+    }
+
+    /* Crawler-safe visibility toggling: English stays visible by default on initial load */
+    body.mode-en #policy-vi {
+      display: none;
+    }
+
+    body.mode-vi #policy-en {
+      display: none;
+    }
+
+    body.mode-both #policy-en,
+    body.mode-both #policy-vi {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 10px 40px;
+      }
+
+      .hero,
+      .policy-card {
+        padding: 20px 18px;
+        border-radius: 20px;
+      }
+
+      .lang-switch {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .lang-btn {
+        flex: 1;
+        text-align: center;
+        padding: 8px 8px;
+        font-size: 0.84rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #111827;
+        padding: 0;
+      }
+
+      .hero,
+      .policy-card,
+      .meta-pill,
+      .summary-callout,
+      .contact-box {
+        background: #FFFFFF;
+        color: #111827;
+        border-color: #CBD5E1;
+        box-shadow: none;
+      }
+
+      .lang-switch,
+      .deck-emblem {
+        display: none;
+      }
+
+      section.policy-section h2,
+      .eyebrow,
+      .lang-tag,
+      a {
+        color: #0F172A;
+      }
+
+      p,
+      li,
+      .meta-val,
+      .meta-val small,
+      .meta-label,
+      footer {
+        color: #111827;
+      }
+
+      .meta-val code,
+      code.inline {
+        color: #111827;
+        background: #F3F4F6;
+        border-color: #D1D5DB;
+      }
+
+      body.mode-en #policy-vi,
+      body.mode-vi #policy-en {
+        display: block;
+      }
+    }
+  </style>
+</head>
+<body class="mode-en">
+  <main class="container">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand-row">
+          <div class="deck-emblem" aria-hidden="true">
+            <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Left Fanned Card: Coral Heart -->
+              <g transform="rotate(-15 32 48)">
+                <rect x="17" y="13" width="23" height="34" rx="4.5" fill="#FFE4EA" stroke="#FF6B8B" stroke-width="2"/>
+                <path d="M28.5 34.5C28.5 34.5 23 30.8 23 27.3C23 25.5 24.4 24.2 26.1 24.2C27.2 24.2 28.1 24.8 28.5 25.7C28.9 24.8 29.8 24.2 30.9 24.2C32.6 24.2 34 25.5 34 27.3C34 30.8 28.5 34.5 28.5 34.5Z" fill="#FF6B8B"/>
+              </g>
+              <!-- Right Fanned Card: Mint Clover -->
+              <g transform="rotate(15 32 48)">
+                <rect x="24" y="13" width="23" height="34" rx="4.5" fill="#DCFCE7" stroke="#10B981" stroke-width="2"/>
+                <circle cx="35.5" cy="26.5" r="2.7" fill="#10B981"/>
+                <circle cx="32.6" cy="30.6" r="2.7" fill="#10B981"/>
+                <circle cx="38.4" cy="30.6" r="2.7" fill="#10B981"/>
+                <rect x="34.5" y="31.5" width="2" height="4.2" rx="1" fill="#10B981"/>
+              </g>
+              <!-- Front Center Card: Clean Paper Deck Sky Diamond + Amber Star Pip -->
+              <rect x="20" y="10" width="24" height="36" rx="5" fill="#FFFFFF" stroke="#38BDF8" stroke-width="2.2"/>
+              <rect x="23" y="13" width="18" height="30" rx="3" fill="none" stroke="#E0F4FF" stroke-width="1.4"/>
+              <path d="M32 21L38.2 28L32 35L25.8 28L32 21Z" fill="#0284C7"/>
+              <circle cx="44" cy="14" r="4.5" fill="#FEF3C7" stroke="#F59E0B" stroke-width="1.5"/>
+              <path d="M44 11.2L44.8 13.1L46.8 13.3L45.3 14.6L45.8 16.6L44 15.5L42.2 16.6L42.7 14.6L41.2 13.3L43.2 13.1L44 11.2Z" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <div>
+            <p class="eyebrow">Daemon Stack</p>
+            <h1 id="page-title">UNO Stack Flow - Privacy Policy &amp; Policies</h1>
+          </div>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn" data-mode="en" aria-pressed="true">English</button>
+          <button type="button" class="lang-btn" data-mode="vi" aria-pressed="false">Tiếng Việt</button>
+          <button type="button" class="lang-btn" data-mode="both" aria-pressed="false">Both</button>
+        </div>
+      </div>
+
+      <div class="meta-grid">
+        <div class="meta-pill">
+          <span class="meta-label">Application</span>
+          <span class="meta-val">UNO Stack Flow<small>Card Sorting Reflex Arcade</small></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Package ID</span>
+          <span class="meta-val"><code>vn.daemonstack.unostackflow</code></span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Developer</span>
+          <span class="meta-val">Daemon Stack</span>
+        </div>
+        <div class="meta-pill">
+          <span class="meta-label">Effective / Last Updated</span>
+          <span class="meta-val">December 16, 2026</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- ENGLISH VERSION -->
+    <section id="policy-en" class="policy-card policy-section" lang="en">
+      <div class="lang-banner">
+        <span class="lang-tag">English Version</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Applies to Android &amp; Google Play distribution</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>At a glance:</strong> UNO Stack Flow is an offline single-player card-sorting reflex arcade game. The current release requires <strong>no</strong> account or sign-in, shows <strong>no</strong> third-party advertisements or in-app purchases, and does <strong>not</strong> collect, transmit, sell, or share any personal data. All scores and preferences are saved strictly locally on your device.
+      </div>
+
+      <h2>1. Overview</h2>
+      <p>
+        This Privacy Policy and Policies document explains how <strong>Daemon Stack</strong> ("we", "our", or "us") handles information and outlines usage terms when you install or play <strong>UNO Stack Flow</strong> (Android Package ID: <code class="inline">vn.daemonstack.unostackflow</code>). By installing or playing UNO Stack Flow, you acknowledge the privacy practices and policies described on this page.
+      </p>
+
+      <h2>2. Information Collection and Use</h2>
+      <p>
+        UNO Stack Flow is built with a privacy-first offline architecture. We do <strong>not</strong> require registration, user accounts, or sign-in, and we do <strong>not</strong> collect, transmit to external servers, store remotely, sell, or share any personally identifiable information or device data, including:
+      </p>
+      <ul>
+        <li>Personal identifiers (name, email address, phone number, or mailing address);</li>
+        <li>Device or advertising identifiers (Google Advertising ID / AAID, IMEI, MAC address, or Android ID);</li>
+        <li>Precise or approximate location data, contacts, photos, local files, or network-transmitted crash logs and behavioral telemetry.</li>
+      </ul>
+
+      <h2>3. Local Device Storage &amp; Data Deletion</h2>
+      <p>
+        To preserve your records and settings between play sessions, UNO Stack Flow stores strictly non-personal gameplay data inside the application's private sandbox storage on your device (in the local save file <code class="inline">stack_flow_save.json</code> via <code class="inline">user://stack_flow_save.json</code>). Locally stored non-personal data includes:
+      </p>
+      <ul>
+        <li>High scores, highest levels reached, best combo streaks, total matched cards, and top-5 local scoreboards across all 3 game modes (<em>Turbo — 1 Lane</em>, <em>Fast — 2 Lanes</em>, and <em>Focus — 3 Lanes</em>);</li>
+        <li>Card Album collection counts and your currently equipped deck theme (<em>Pastel Bento</em>, <em>Jelly Pop</em>, <em>Sunset Dream</em>, <em>Geo Prism</em>, <em>Combo Crystal</em>, or <em>Royal Velvet</em> — all unlocked and available free of charge);</li>
+        <li>Local user settings: background music (BGM) toggle (on/off) and display language (English or Vietnamese).</li>
+      </ul>
+      <p>
+        <strong>How to delete your data:</strong> Because all saved state resides exclusively on your device and is never uploaded to any remote server, you can permanently erase all UNO Stack Flow data at any time via <em>Android Settings &rarr; Apps &rarr; UNO Stack Flow &rarr; Storage &rarr; Clear data</em>, or by uninstalling the app from your device.
+      </p>
+
+      <h2>4. Permissions &amp; Offline Operation</h2>
+      <p>
+        UNO Stack Flow operates 100% offline and does not require an internet connection to play. All card vector graphics and procedural sound effects and background music are generated directly on your device. The application requests zero sensitive system permissions—it does <strong>not</strong> access your camera, microphone, location, contacts, phone state, or external media storage.
+      </p>
+
+      <h2>5. Third-Party Services, Advertising &amp; In-App Purchases</h2>
+      <p>
+        The current release of UNO Stack Flow contains <strong>no</strong> third-party advertising networks, <strong>no</strong> third-party analytics or tracking SDKs, and <strong>no</strong> in-app purchase or billing SDKs. When you install or update the application via Google Play Store, Google may independently process standard distribution or installation diagnostics under Google's own privacy policy.
+      </p>
+      <p>
+        If any future update to UNO Stack Flow introduces optional online features, advertising SDKs, or other third-party services, we will update this page and our Google Play Data Safety declarations prior to releasing that update.
+      </p>
+
+      <h2>6. Children's &amp; Family Privacy</h2>
+      <p>
+        UNO Stack Flow is designed for general audiences and all ages. We do not knowingly collect, solicit, or store personal data from children or users of any age. Because the game collects zero personal information, displays no third-party ads, and makes no external network calls, it complies with applicable children's privacy regulations (including COPPA and GDPR-K) as well as Google Play Families and User Data policies.
+      </p>
+
+      <h2>7. Data Security &amp; User Rights</h2>
+      <p>
+        All locally saved game state is isolated inside your Android operating system's application sandbox and is never transmitted over any network by UNO Stack Flow. Because we do not collect, hold, or process personal data on external servers, you retain full, direct control over your local game data in alignment with global privacy frameworks such as the GDPR and CCPA.
+      </p>
+
+      <h2>8. Terms of Use &amp; Game Policies</h2>
+      <p>
+        By downloading and playing UNO Stack Flow, you agree to the following basic usage policies:
+      </p>
+      <ul>
+        <li><strong>License:</strong> Daemon Stack grants you a personal, non-exclusive, non-transferable, revocable license to install and play UNO Stack Flow for non-commercial personal entertainment.</li>
+        <li><strong>Fair &amp; Safe Play:</strong> All modes, special power-up cards, card album entries, and deck skins are playable locally with zero real-money gambling, no loot boxes, and no paid virtual currency.</li>
+        <li><strong>Independent Creation Notice:</strong> UNO Stack Flow is an original card-sorting reflex arcade game independently developed and published by Daemon Stack, and is not affiliated with, endorsed by, or sponsored by any third-party physical card game trademark owner.</li>
+      </ul>
+
+      <h2>9. Changes to This Policy</h2>
+      <p>
+        We may revise this Privacy Policy and Policies page from time to time when adding new features or updating compliance disclosures. Any updates will be published on this page with a revised <em>Effective / Last Updated</em> date shown at the top.
+      </p>
+
+      <h2>10. Contact Us</h2>
+      <p>
+        If you have any questions, privacy requests, or feedback regarding UNO Stack Flow or these policies, please reach out to us:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Daemon Stack</p>
+        <p><strong>Application:</strong> UNO Stack Flow (<code class="inline">vn.daemonstack.unostackflow</code>)</p>
+        <p><strong>Support Email:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- VIETNAMESE VERSION -->
+    <section id="policy-vi" class="policy-card policy-section" lang="vi">
+      <div class="lang-banner">
+        <span class="lang-tag">Phiên bản Tiếng Việt</span>
+        <span style="color: var(--text-muted); font-size: 0.88rem;">Áp dụng cho ứng dụng Android trên Google Play &bull; Ngày 16 tháng 12 năm 2026</span>
+      </div>
+
+      <div class="summary-callout">
+        <strong>Tóm tắt nhanh:</strong> UNO Stack Flow là trò chơi phản xạ xếp bài theo màu/số chơi đơn ngoại tuyến (offline). Phiên bản hiện tại <strong>không</strong> yêu cầu đăng ký hay đăng nhập, <strong>không</strong> hiển thị quảng cáo bên thứ ba hay mua hàng trong ứng dụng (IAP), và <strong>không</strong> thu thập, gửi đi, bán hay chia sẻ bất kỳ dữ liệu cá nhân nào. Mọi điểm số và cài đặt được lưu hoàn toàn cục bộ trên thiết bị của bạn.
+      </div>
+
+      <h2>1. Giới thiệu chung</h2>
+      <p>
+        Tài liệu Chính sách Bảo mật &amp; Điều khoản này giải thích cách <strong>Daemon Stack</strong> ("chúng tôi") xử lý thông tin và nêu rõ các chính sách sử dụng khi bạn cài đặt hoặc chơi trò chơi <strong>UNO Stack Flow</strong> (Mã gói Android / Package ID: <code class="inline">vn.daemonstack.unostackflow</code>). Khi sử dụng UNO Stack Flow, bạn xác nhận đã đọc và đồng ý với các nguyên tắc nêu trên trang này.
+      </p>
+
+      <h2>2. Thu thập và sử dụng thông tin</h2>
+      <p>
+        UNO Stack Flow được thiết kế theo kiến trúc ngoại tuyến ưu tiên quyền riêng tư. Trò chơi <strong>không</strong> yêu cầu tạo tài khoản hay đăng nhập, và <strong>không</strong> thu thập, gửi lên máy chủ ngoài, lưu trữ từ xa, bán hoặc chia sẻ bất kỳ thông tin nhận dạng cá nhân hay dữ liệu thiết bị nào, bao gồm:
+      </p>
+      <ul>
+        <li>Thông tin cá nhân (họ tên, email, số điện thoại, địa chỉ cư trú);</li>
+        <li>Mã định danh thiết bị hoặc mã quảng cáo (Google Advertising ID / AAID, IMEI, địa chỉ MAC, Android ID);</li>
+        <li>Dữ liệu vị trí chính xác hoặc tương đối, danh bạ, hình ảnh, tệp tin trên máy hoặc báo cáo lỗi và dữ liệu theo dõi hành vi gửi qua mạng.</li>
+      </ul>
+
+      <h2>3. Lưu trữ cục bộ trên thiết bị &amp; Xóa dữ liệu</h2>
+      <p>
+        Để giữ nguyên kỷ lục và tùy chọn cá nhân giữa các lần mở game, UNO Stack Flow chỉ lưu dữ liệu trò chơi phi cá nhân ngay trong vùng nhớ riêng (application sandbox) trên thiết bị của bạn (tại tệp lưu cục bộ <code class="inline">stack_flow_save.json</code> qua đường dẫn <code class="inline">user://stack_flow_save.json</code>). Dữ liệu lưu tại máy bao gồm:
+      </p>
+      <ul>
+        <li>Điểm kỷ lục, cấp độ cao nhất, chuỗi combo tối đa, tổng số thẻ đã ghép đúng và bảng xếp hạng Top 5 cục bộ cho cả 3 chế độ chơi (<em>Siêu tốc — 1 Làn</em>, <em>Nhanh — 2 Làn</em> và <em>Tập trung — 3 Làn</em>);</li>
+        <li>Số lượng sưu tầm trong Sổ tay Thẻ bài và giao diện bộ bài đang chọn (<em>Kẹo Bông Bento</em>, <em>Thạch Trái Cây</em>, <em>Hoàng Hôn Mơ</em>, <em>Lăng Kính Kim Cương</em>, <em>Pha Lê Lấp Lánh</em>, <em>Nhung Hoàng Gia</em> — tất cả đều mở sẵn miễn phí);</li>
+        <li>Tùy chọn người dùng cục bộ: bật/tắt nhạc nền (BGM) và ngôn ngữ hiển thị (Tiếng Việt hoặc Tiếng Anh).</li>
+      </ul>
+      <p>
+        <strong>Cách xóa dữ liệu:</strong> Vì toàn bộ trạng thái lưu chỉ nằm trên thiết bị của bạn và không bao giờ được tải lên máy chủ nào, bạn có thể xóa vĩnh viễn toàn bộ dữ liệu của UNO Stack Flow bất cứ lúc nào tại <em>Cài đặt Android &rarr; Ứng dụng &rarr; UNO Stack Flow &rarr; Lưu trữ &rarr; Xóa dữ liệu</em>, hoặc gỡ cài đặt ứng dụng khỏi điện thoại.
+      </p>
+
+      <h2>4. Quyền truy cập &amp; Hoạt động ngoại tuyến</h2>
+      <p>
+        UNO Stack Flow hoạt động ngoại tuyến 100% và không yêu cầu kết nối Internet để chơi. Toàn bộ đồ họa vector lá bài cũng như hiệu ứng âm thanh và nhạc nền được tổng hợp trực tiếp ngay trên thiết bị. Ứng dụng không yêu cầu bất kỳ quyền hệ thống nhạy cảm nào—trò chơi <strong>không</strong> truy cập máy ảnh (Camera), micro, vị trí địa lý, danh bạ, trạng thái cuộc gọi hay bộ nhớ phương tiện ngoài.
+      </p>
+
+      <h2>5. Dịch vụ bên thứ ba, Quảng cáo &amp; Giao dịch trong ứng dụng</h2>
+      <p>
+        Phiên bản UNO Stack Flow hiện tại <strong>không</strong> tích hợp mạng quảng cáo bên thứ ba, <strong>không</strong> gắn SDK phân tích hay theo dõi hành vi, và <strong>không</strong> tích hợp cổng thanh toán mua hàng trong ứng dụng (IAP). Lưu ý rằng khi bạn tải hoặc cập nhật ứng dụng qua Google Play Store, bản thân Google Play có thể xử lý dữ liệu chẩn đoán phân phối/cài đặt tiêu chuẩn theo chính sách bảo mật riêng của Google.
+      </p>
+      <p>
+        Nếu các bản cập nhật trong tương lai của UNO Stack Flow bổ sung tính năng trực tuyến tùy chọn, quảng cáo hoặc dịch vụ bên thứ ba, chúng tôi sẽ cập nhật trang này và khai báo lại mục An toàn dữ liệu (Data Safety) trên Google Play Console trước khi phát hành.
+      </p>
+
+      <h2>6. Quyền riêng tư của trẻ em &amp; Gia đình</h2>
+      <p>
+        UNO Stack Flow phù hợp cho mọi lứa tuổi. Chúng tôi không chủ đích thu thập, yêu cầu hay lưu trữ thông tin cá nhân từ trẻ em hoặc người dùng ở bất kỳ độ tuổi nào. Vì trò chơi thu thập bằng không (0) dữ liệu cá nhân, không hiển thị quảng cáo bên thứ ba và không kết nối mạng ra ngoài, ứng dụng tuân thủ các quy định bảo vệ quyền riêng tư trẻ em hiện hành (gồm COPPA và GDPR-K) cũng như chính sách Gia đình và Dữ liệu người dùng của Google Play.
+      </p>
+
+      <h2>7. Bảo mật dữ liệu &amp; Quyền của người dùng</h2>
+      <p>
+        Toàn bộ dữ liệu lưu trạng thái trò chơi được cách ly an toàn trong hộp cát (application sandbox) của hệ điều hành Android và không bao giờ được UNO Stack Flow truyền qua mạng. Vì chúng tôi không thu thập, lưu giữ hay xử lý dữ liệu cá nhân trên máy chủ ngoài, bạn hoàn toàn trực tiếp làm chủ dữ liệu cục bộ của mình phù hợp với các khung bảo vệ quyền riêng tư như GDPR và CCPA.
+      </p>
+
+      <h2>8. Điều khoản Sử dụng &amp; Chính sách Trò chơi</h2>
+      <p>
+        Khi tải xuống và chơi UNO Stack Flow, bạn đồng ý với các quy tắc sử dụng cơ bản sau:
+      </p>
+      <ul>
+        <li><strong>Quyền sử dụng:</strong> Daemon Stack cấp cho bạn quyền sử dụng cá nhân, không độc quyền, không chuyển nhượng và có thể thu hồi để cài đặt và chơi UNO Stack Flow phục vụ giải trí phi thương mại.</li>
+        <li><strong>Trải nghiệm công bằng &amp; an toàn:</strong> Mọi chế độ chơi, lá bài kỹ năng đặc biệt, sổ tay sưu tầm và bộ giao diện thẻ bài đều hoạt động cục bộ, không có cờ bạc ăn tiền thật, không vòng quay trả phí hay tiền ảo trả phí.</li>
+        <li><strong>Thông báo sáng tạo độc lập:</strong> UNO Stack Flow là trò chơi phản xạ xếp bài màu sắc và con số nguyên bản do Daemon Stack độc lập phát triển và phát hành; không liên kết, chứng thực hay tài trợ bởi bất kỳ chủ sở hữu thương hiệu bài giấy vật lý bên thứ ba nào.</li>
+      </ul>
+
+      <h2>9. Thay đổi Chính sách</h2>
+      <p>
+        Chúng tôi có thể cập nhật trang Chính sách Bảo mật &amp; Điều khoản này theo thời gian khi bổ sung tính năng mới hoặc cập nhật thông tin tuân thủ. Mọi sửa đổi sẽ được công bố tại trang này kèm mốc ngày <em>Cập nhật gần nhất</em> mới ở phần đầu.
+      </p>
+
+      <h2>10. Liên hệ</h2>
+      <p>
+        Nếu bạn có bất kỳ câu hỏi, yêu cầu về quyền riêng tư hoặc phản hồi nào liên quan đến UNO Stack Flow và các chính sách này, vui lòng liên hệ với chúng tôi:
+      </p>
+      <div class="contact-box">
+        <p><strong>Nhà phát triển:</strong> Daemon Stack</p>
+        <p><strong>Ứng dụng:</strong> UNO Stack Flow (<code class="inline">vn.daemonstack.unostackflow</code>)</p>
+        <p><strong>Email hỗ trợ:</strong> <a href="mailto:alpha.lloyd1368@gmail.com">alpha.lloyd1368@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Daemon Stack &mdash; UNO Stack Flow (<code class="inline">vn.daemonstack.unostackflow</code>)
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var body = document.body;
+      var pageTitle = document.getElementById("page-title");
+      var buttons = document.querySelectorAll(".lang-btn[data-mode]");
+
+      function setMode(mode) {
+        if (mode !== "en" && mode !== "vi" && mode !== "both") {
+          mode = "en";
+        }
+        body.classList.remove("mode-en", "mode-vi", "mode-both");
+        body.classList.add("mode-" + mode);
+
+        for (var i = 0; i < buttons.length; i++) {
+          var btn = buttons[i];
+          var active = btn.getAttribute("data-mode") === mode;
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        }
+
+        if (pageTitle) {
+          if (mode === "vi") {
+            pageTitle.textContent = "UNO Stack Flow - Chính Sách Bảo Mật & Điều Khoản";
+            document.title = "Chính Sách Bảo Mật & Điều Khoản - UNO Stack Flow | Daemon Stack";
+          } else if (mode === "both") {
+            pageTitle.textContent = "UNO Stack Flow - Privacy Policy / Chính Sách Bảo Mật";
+            document.title = "Privacy Policy & Terms - UNO Stack Flow | Daemon Stack";
+          } else {
+            pageTitle.textContent = "UNO Stack Flow - Privacy Policy & Policies";
+            document.title = "Privacy Policy & Terms - UNO Stack Flow | Daemon Stack";
+          }
+        }
+      }
+
+      for (var j = 0; j < buttons.length; j++) {
+        buttons[j].addEventListener("click", function () {
+          setMode(this.getAttribute("data-mode"));
+        });
+      }
+
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var qLang = params.get("lang");
+        var hash = (window.location.hash || "").replace("#", "").toLowerCase();
+        if (qLang === "vi" || qLang === "both" || qLang === "en") {
+          setMode(qLang);
+        } else if (hash === "vi" || hash === "policy-vi") {
+          setMode("vi");
+        } else if (hash === "both") {
+          setMode("both");
+        }
+      } catch (err) {
+        setMode("en");
+      }
+    })();
+  </script>
+</body>
+</html>
